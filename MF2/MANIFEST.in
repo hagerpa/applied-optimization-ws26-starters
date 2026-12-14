@@ -1,0 +1,4 @@
+include my_fit.py
+include synthetic_moderate-smile.png
+include project_MF2.pdf
+prune data

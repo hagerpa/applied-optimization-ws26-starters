@@ -1,0 +1,8 @@
+include my_fit.py
+include prepare_data.py
+include DATA.md
+include dual.md
+include specimens.png
+include observations.png
+include classification.png
+include project_ML4.pdf

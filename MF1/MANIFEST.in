@@ -1,0 +1,4 @@
+include my_fit.py
+include synthetic-implied-volatility.png
+include project_MF1.pdf
+prune data

@@ -1,0 +1,5 @@
+include my_fit.py
+include rainfall.png
+include project_OT1.pdf
+include DATA.md
+include prepare_data.py

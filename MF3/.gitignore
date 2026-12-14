@@ -1,0 +1,9 @@
+/data/
+*.egg-info/
+__pycache__/
+.venv/
+/build/
+/dist/
+.DS_Store
+/*-smile.png
+!/synthetic_moderate-smile.png

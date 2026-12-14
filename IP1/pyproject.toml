@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "applied-optimization-ip1"
+version = "0.1.0"
+description = "Recovering a signal from incomplete observations"
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "matplotlib>=3.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
